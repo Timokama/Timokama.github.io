@@ -8,7 +8,7 @@ const PRODUCTS = [
   {id:3,name:'Sneakers',category:'Fashion',price:2800,description:'Comfortable running shoes',image:'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600'},
   {id:4,name:'Leather Jacket',category:'Fashion',price:5500,description:'Premium black leather jacket',image:'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600'},
   {id:5,name:'Sofa Chair',category:'Furniture',price:18500,description:'Modern comfortable lounge chair',image:'https://images.unsplash.com/photo-1592078615290-033ee584e267?w=600'},
-  {id:6,name:'Wooden Table',category:'Furniture',price:12000,description:'Solid wood dining table',image:'https://images.unsplash.com/photo-1577140917170-285929fb55b7?w=600'},
+  {id:6,name:'Wooden Table',category:'Furniture',price:12000,description:'Solid wood dining table',image:'https://images.pexels.com/photos/2995012/pexels-photo-2995012.jpeg?auto=compress&cs=tinysrgb&w=600'},
   {id:7,name:'Basketball',category:'Sports',price:1800,description:'Official size indoor/outdoor ball',image:'https://images.unsplash.com/photo-1519861531473-9200262188bf?w=600'},
   {id:8,name:'Dumbbells Set',category:'Sports',price:4200,description:'Adjustable weights for home gym',image:'https://images.unsplash.com/photo-1638536532686-d610adfc8e5c?w=600'},
   {id:9,name:'Sunglasses',category:'Accessories',price:1200,description:'UV protection stylish shades',image:'https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600'},
